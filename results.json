@@ -1,0 +1,50 @@
+[
+  {
+    "lr": 0.05,
+    "status": "converged",
+    "iterations_to_converge": 138,
+    "steps_run": 138,
+    "final_x": 1.9999990306149933,
+    "final_loss": 1.0000000000009397
+  },
+  {
+    "lr": 0.1,
+    "status": "converged",
+    "iterations_to_converge": 66,
+    "steps_run": 66,
+    "final_x": 1.9999991965309778,
+    "final_loss": 1.0000000000006457
+  },
+  {
+    "lr": 0.5,
+    "status": "converged",
+    "iterations_to_converge": 1,
+    "steps_run": 1,
+    "final_x": 2.0,
+    "final_loss": 1.0
+  },
+  {
+    "lr": 0.9,
+    "status": "converged",
+    "iterations_to_converge": 66,
+    "steps_run": 66,
+    "final_x": 1.9999991965309778,
+    "final_loss": 1.0000000000006457
+  },
+  {
+    "lr": 1.0,
+    "status": "not converged",
+    "iterations_to_converge": null,
+    "steps_run": 1000,
+    "final_x": 0.0,
+    "final_loss": 5.0
+  },
+  {
+    "lr": 1.1,
+    "status": "diverged",
+    "iterations_to_converge": null,
+    "steps_run": 72,
+    "final_x": -1004798.195964776,
+    "final_loss": 1009623433811.8522
+  }
+]
